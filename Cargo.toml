@@ -1,6 +1,6 @@
 [package]
 name = "atlas-069-superduper-dsp"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "37 Rust plugins (incl. Kubyz jaw-harp synth, Wind, granular) with MCP control"
