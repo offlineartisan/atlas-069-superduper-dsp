@@ -1,10 +1,16 @@
 # atlas-069-superduper-dsp
 
-37 Rust plugins (incl. Kubyz jaw-harp synth, Wind, granular) with MCP control
+**Jaw spring** · Pluck a jaw harp through a moving mouth cavity.
+
+![Atlas 069 Jaw spring CLAP editor with Twist, Pluck, Twang and Body controls](docs/screenshot.png)
+
+[More in Voices and winds](https://github.com/offlineartisan/gedk-atlas#voices-and-winds) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [fortunto2/superduper-dsp](https://github.com/fortunto2/superduper-dsp) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — 37 Rust plugins (incl. Kubyz jaw-harp synth, Wind, granular) with MCP control
 
 ## Download (Linux & macOS CLAP)
 
